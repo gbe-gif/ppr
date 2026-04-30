@@ -573,7 +573,7 @@ const AlienPage = () => (
                 <img 
                   src={alien.image} 
                   alt={alien.name} 
-                  className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
+                  className="w-full h-full object-cover"
                   referrerPolicy="no-referrer"
                 />
               </div>
