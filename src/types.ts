@@ -37,6 +37,8 @@ export interface Member {
   specialSkillName: string;
   room: string;
   image: string;
+  specialForces: string;
+  specialForcesDesc: string;
 }
 
 export interface Alien {

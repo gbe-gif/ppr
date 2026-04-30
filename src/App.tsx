@@ -489,11 +489,19 @@ const RecordPage = () => (
           </div>
           <div className="p-5 space-y-4">
             <div className="flex justify-between items-start">
-              <div>
+              <div className="flex-1">
                 <h3 className={`text-xl font-black mb-1 text-neon-${member.color}`}>{member.name}</h3>
-                <p className="text-xs font-bold text-gray-400">본명: {member.realName} / {member.age}세</p>
+                <div className="flex flex-col mb-1">
+                  <span className={`text-[10px] font-black text-neon-${member.color} uppercase tracking-tighter`}>
+                    {member.specialForces}
+                  </span>
+                  <span className="text-[8px] text-gray-500 leading-tight">
+                    {member.specialForcesDesc}
+                  </span>
+                </div>
+                <p className="text-[10px] font-bold text-gray-400 italic">본명: {member.realName} / {member.age}세</p>
               </div>
-              <div className="px-3 py-1 bg-white/10 rounded-full text-[10px] font-black uppercase tracking-widest italic">
+              <div className="px-3 py-1 bg-white/10 rounded-full text-[10px] font-black uppercase tracking-widest italic shrink-0">
                 {member.mbti}
               </div>
             </div>

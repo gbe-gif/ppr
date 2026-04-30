@@ -21,7 +21,9 @@ export const MEMBERS: Member[] = [
     specialSkillName: '셀 오버드라이브',
     specialSkill: '텔로미어 빔을 쏴 세포 분열을 미친 듯이 가속함. 타겟은 수초 내로 급속 노화되어 먼지가 되거나 태아 세포로 퇴화됨.',
     room: '1층 현관 바로 왼쪽 방. 탑건과 본드 시리즈 포스터, 아령과 프로틴 상자가 널브러진 SS사이즈 침대.',
-    image: 'https://gbe88.uk/PR/R_1.webp'
+    image: 'https://gbe88.uk/PR/R_1.webp',
+    specialForces: '707 특임대',
+    specialForcesDesc: '국가급 대테러 특수임무를 수행하는 육군 특전사의 최정예 부대'
   },
   {
     id: 'blue',
@@ -43,7 +45,9 @@ export const MEMBERS: Member[] = [
     specialSkillName: '데카 폴딩 프레스',
     specialSkill: '거대 괴수의 뼈와 살을 종이접기하듯 접어 손바닥만 한 압축 큐브로 만들어버림.',
     room: '2층 가장 안쪽 모노톤 인테리어 방. 주식 차트용 고성능 컴퓨터 세팅.',
-    image: 'https://gbe88.uk/PR/B_1.webp'
+    image: 'https://gbe88.uk/PR/B_1.webp',
+    specialForces: '707 특임대',
+    specialForcesDesc: '국가급 대테러 특수임무를 수행하는 육군 특전사의 최정예 부대'
   },
   {
     id: 'yellow',
@@ -65,7 +69,9 @@ export const MEMBERS: Member[] = [
     specialSkillName: '카본디옥사이드 락',
     specialSkill: '적 주변 산소를 모조리 이산화탄소로 치환해 순식간에 질식시킴.',
     room: '1층 주방 바로 옆 방. 업소용 냉장고와 간식 선반이 꽉 차 있음.',
-    image: 'https://gbe88.uk/PR/Y_1.webp'
+    image: 'https://gbe88.uk/PR/Y_1.webp',
+    specialForces: 'HID (육군 첩보부대)',
+    specialForcesDesc: '정보 수집 및 특수 공작을 수행하는 육군 직할의 기밀 정보부대'
   },
   {
     id: 'green',
@@ -87,7 +93,9 @@ export const MEMBERS: Member[] = [
     specialSkillName: '앱솔루트 바인드',
     specialSkill: '타겟의 신체끼리 혹은 주변 사물과 분자 단위로 영구 용접해버림.',
     room: '2층 계단 바로 맞은편. 포근한 섬유유연제 향과 곰인형 가득.',
-    image: 'https://gbe88.uk/PR/G_1.webp'
+    image: 'https://gbe88.uk/PR/G_1.webp',
+    specialForces: 'SSU (해군 해난구조전대)',
+    specialForcesDesc: '해난 구조, 침몰선 인양 등 극한의 해상 임무를 수행하는 해군 특수부대'
   },
   {
     id: 'black',
@@ -109,7 +117,9 @@ export const MEMBERS: Member[] = [
     specialSkillName: '일리미네이션 태그',
     specialSkill: "타겟에 '쓰레기 배출' 스티커를 붙이면, 우주적 분해기가 나타나 인과율째로 갈아 소멸시킴.",
     room: '1층 구석 화이트 톤 방. 침대 대신 4인용 소파와 커다란 TV.',
-    image: 'https://gbe88.uk/PR/K_1.webp'
+    image: 'https://gbe88.uk/PR/K_1.webp',
+    specialForces: 'CCT (공군 공정통제사)',
+    specialForcesDesc: '가장 먼저 적지에 투입되어 기상 관측 및 항공 관제를 수행하는 공군 최정예'
   }
 ];
 
