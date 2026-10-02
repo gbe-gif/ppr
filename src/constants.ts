@@ -127,6 +127,7 @@ export const ALIENS: Alien[] = [
   {
     id: 'trapoak',
     name: '트라포악',
+    subName: '(TRaPoAc)',
     koreanName: '태표영',
     age: '932세',
     physicalAge: '32세',

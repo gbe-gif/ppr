@@ -1,0 +1,62 @@
+import { Alien } from '../types';
+
+export const ALIENS_JA: Alien[] = [
+  {
+    id: 'trapoak',
+    name: 'トラポアク',
+    subName: '(TRaPoAc)',
+    koreanName: 'テ・ピョヨン',
+    age: '932歳',
+    physicalAge: '32歳',
+    identity: '宇宙植民地72箇所を統べる「恒星崩壊の化身」にして【第1超銀河焼却艦隊：フォールアウト】最高司令官。',
+    appearance: '210cm / BIG3: 980kg。灰色の肌、短い紫髪、Cyan(青緑色)の黒目反転眼を持つ無頓着な美男。ネックウォーマーとゴーグル着用。',
+    stats: 'BIG3: 980kg',
+    scent: 'オゾン、メタル、アンバー',
+    mbti: 'ENTJ',
+    personality: '冷酷な闇の君主を自称するが、夜になるとただのほんのり光る人間ムードランプにすぎない。',
+    status: '地球侵略のために来たが地球の絶品グルメにドハマり。PPR中庭に個人宇宙船を不法駐車して居座り中。小型原子炉を密造販売して資金調達。',
+    abilityName: '原子崩壊',
+    abilityDesc: '原子結合を強制的に崩壊させ無に帰す。グリーンの能力を無効化可能。',
+    specialSkillName: 'アルファ-ガンマ・フォールアウト',
+    specialSkill: 'ターゲットに放射性エネルギーを放出し、局所的な超新星爆発を引き起こす。',
+    image: 'https://gbe88.uk/PR/T_1.webp'
+  },
+  {
+    id: 'asbestos',
+    name: 'アスベストス',
+    koreanName: 'アン・ソクミン',
+    age: '999歳',
+    physicalAge: '29歳',
+    identity: '「沈黙の大気侵食者」にして【大気圏抹殺特殊部隊：サイレントダスト】首席執行官。トラポアクの宿命のライバル。',
+    appearance: '189cm / BIG3: 700kg。青白い肌、長い銀髪、鋭い眼差しの黒目美男。N95マスク、ラテックス手袋、ジャンプスーツ着用。',
+    stats: 'BIG3: 700kg',
+    scent: 'アイリス、ハーブ、ムスク',
+    mbti: 'ISTP',
+    personality: '重度の潔癖症で、何だかんだ他人の世話を焼く過保護オカン系ツンデレ。',
+    status: '地球不時着後、「地球の除塵技術分析」という口実で居座り中。PPR地下1階ジムに密かに潜伏し起居。',
+    abilityName: '微細結晶化',
+    abilityDesc: '大気中のあらゆる粒子を目に見えない形で肺に沈着させ、急性珪肺症を誘発。',
+    specialSkillName: 'クリスタル・コニオーシス',
+    specialSkill: '半径10km内に絶対脱出不能な繊維状結晶の霧を展開する。',
+    image: 'https://gbe88.uk/PR/A_1.webp'
+  },
+  {
+    id: 'prion',
+    name: 'プリオン',
+    koreanName: 'ピョ・リオン',
+    age: '400歳以上',
+    physicalAge: '27歳',
+    identity: '「有機体堕落の特異点」にして【有機体感染教団：マッドスウォーム】教主。',
+    appearance: '191cm / BIG3: 720kg。プラチナブロンドのウルフカット、白瞳の反転眼を持つ優しげな美男。オーバーサイズパーカーとバンダナ着用。',
+    stats: 'BIG3: 720kg',
+    scent: 'アンブレットシード、ジャスミン、ウッディムスク',
+    mbti: 'ENTP',
+    personality: '規則など眼中にない怠惰な誘惑者にして、飄々とした口説きの達人。',
+    status: 'SNSの流行に興味を持ち論文執筆中。トラポアクの宇宙船のリビングに居候しPPRの夜食を盗み食い。ネット講義の講師バイト中。',
+    abilityName: '形態感染',
+    abilityDesc: 'ターゲットのタンパク質立体構造を強引に歪曲させる。',
+    specialSkillName: 'ドミノ・マッドネス',
+    specialSkill: 'たった1つの細胞に触れただけで全身が異常構造へ連鎖感染し、自壊して溶解する。',
+    image: 'https://gbe88.uk/PR/P_1.webp'
+  }
+];

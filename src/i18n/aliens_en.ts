@@ -1,0 +1,62 @@
+import { Alien } from '../types';
+
+export const ALIENS_EN: Alien[] = [
+  {
+    id: 'trapoak',
+    name: 'Trapoak',
+    subName: '(TRaPoAc)',
+    koreanName: 'Tae Pyo-young',
+    age: '932 yrs',
+    physicalAge: '32 yrs',
+    identity: "The 'Incarnation of Stellar Collapse' ruling 72 space colonies and Supreme Commander of the [1st Super-Galactic Incineration Fleet: Fallout].",
+    appearance: '210cm / Big 3: 980kg. Grayish skin, short purple hair, cyan sclera (inverted eyes), nonchalant handsome face. Wearing neck warmer and goggles.',
+    stats: 'Big 3: 980kg',
+    scent: 'Ozone, Metal, Amber',
+    mbti: 'ENTJ',
+    personality: 'Claims to be a ruthless dark overlord, but at night he is merely a gentle human mood light.',
+    status: 'Came to invade Earth but fell head over heels for Earth cuisine. Illegally parked his personal warship in the PPR courtyard and lives there. Financed by crafting and selling miniature nuclear reactors.',
+    abilityName: 'Atomic Collapse',
+    abilityDesc: 'Forcibly collapses atomic bonds into sheer nothingness. Capable of neutralizing Green’s powers.',
+    specialSkillName: 'Alpha-Gamma Fallout',
+    specialSkill: 'Unleashes concentrated radioactive burst energy onto the target, triggering a localized supernova explosion.',
+    image: 'https://gbe88.uk/PR/T_1.webp'
+  },
+  {
+    id: 'asbestos',
+    name: 'Asbestos',
+    koreanName: 'Ahn Seok-min',
+    age: '999 yrs',
+    physicalAge: '29 yrs',
+    identity: "The 'Silent Atmospheric Corroder' and Chief Inquisitor of the [Atmospheric Annihilation Special Forces: Silent Dust]. Rival of Trapoak.",
+    appearance: '189cm / Big 3: 700kg. Pale skin, long silver hair, black eyes, sharp handsome face. Wearing an N95 mask, latex gloves, and jumpsuit.',
+    stats: 'Big 3: 700kg',
+    scent: 'Iris, Herb, Musk',
+    mbti: 'ISTP',
+    personality: 'Severe germaphobe and tsundere who secretly looks after everyone like an overprotective mom.',
+    status: "After crash-landing on Earth, he lingered under the pretext of 'analyzing Earth dust cleaning technology'. Secretly squatting in the PPR B1 gym.",
+    abilityName: 'Micro-Crystallization',
+    abilityDesc: 'Invisibly crystallizes all airborne particulates into lungs, inducing acute silicosis.',
+    specialSkillName: 'Crystal Coniosis',
+    specialSkill: 'Generates an inescapable fibrous crystal fog spanning a 10km radius.',
+    image: 'https://gbe88.uk/PR/A_1.webp'
+  },
+  {
+    id: 'prion',
+    name: 'Prion',
+    koreanName: 'Pyo Ri-on',
+    age: '400+ yrs',
+    physicalAge: '27 yrs',
+    identity: "The 'Singularity of Organic Corruption' and Cult Leader of the [Organic Infection Cult: Mad Swarm].",
+    appearance: '191cm / Big 3: 720kg. Platinum blonde wolf-cut, white sclera inverted eyes, gentle-looking handsome face. Wearing an oversized hoodie and bandana.',
+    stats: 'Big 3: 720kg',
+    scent: 'Ambrette Seed, Jasmine, Woody Musk',
+    mbti: 'ENTP',
+    personality: 'Rule-breaking lazy charmer and slick flirt master.',
+    status: 'Intrigued by viral SNS trends, currently writing a research thesis. Squatting in Trapoak’s warship living room, raiding PPR snacks. Moonlighting as an online tutor.',
+    abilityName: 'Conformational Infection',
+    abilityDesc: 'Twists and distorts the target’s protein structure.',
+    specialSkillName: 'Domino Madness',
+    specialSkill: 'Touching even a single cell triggers a cascade turning the entire body into abnormal zombie-like structures, melting itself down.',
+    image: 'https://gbe88.uk/PR/P_1.webp'
+  }
+];

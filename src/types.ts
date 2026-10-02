@@ -8,6 +8,8 @@ export enum PageId {
   GUIDE = 'guide'
 }
 
+export type Language = 'ko' | 'en' | 'ja';
+
 export interface Persona {
   id: string;
   category: 'pink_white' | 'orange_purple' | 'gold_silver' | 'random_pool';
@@ -44,6 +46,7 @@ export interface Member {
 export interface Alien {
   id: string;
   name: string;
+  subName?: string;
   koreanName: string;
   age: string;
   physicalAge: string;
